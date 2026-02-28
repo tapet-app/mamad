@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ממ"ד - שחקן</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/player.css">
+  <link rel="stylesheet" href="/css/animations.css">
+</head>
+<body>
+  <div class="player-container">
+
+    <!-- Join Screen -->
+    <div id="join-screen" class="screen active">
+      <div class="center">
+        <h1>ממ"ד</h1>
+        <p class="subtitle">הצטרפו למשחק</p>
+
+        <div class="join-form">
+          <input id="code-input" class="input input-code" type="text"
+                 inputmode="numeric" maxlength="4" placeholder="קוד">
+          <input id="name-input" class="input" type="text"
+                 maxlength="20" placeholder="הכינוי שלכם">
+          <button id="join-btn" class="btn btn-primary btn-large">
+            הצטרפו
+          </button>
+          <div id="join-error" class="error-msg"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Waiting Screen -->
+    <div id="waiting-screen" class="screen">
+      <div class="center">
+        <div class="waiting-icon">🏠</div>
+        <h2 id="player-name-display"></h2>
+        <p class="subtitle">ממתינים שהמשחק יתחיל...</p>
+      </div>
+    </div>
+
+    <!-- Question Screen -->
+    <div id="question-player-screen" class="screen">
+      <div style="text-align: center; width: 100%;">
+        <span id="p-q-number" class="subtitle"></span>
+        <div id="p-q-text" class="player-question-text"></div>
+      </div>
+
+      <div id="player-answers" class="player-answers">
+        <button class="answer-btn" data-index="0"></button>
+        <button class="answer-btn" data-index="1"></button>
+        <button class="answer-btn" data-index="2"></button>
+        <button class="answer-btn" data-index="3"></button>
+      </div>
+
+      <!-- Locked state (after answering) -->
+      <div id="locked-state" class="answer-locked hidden">
+        <div class="locked-icon">✓</div>
+        <p class="subtitle">התשובה נשלחה!</p>
+      </div>
+    </div>
+
+    <!-- Result Screen -->
+    <div id="result-screen" class="screen">
+      <div class="center">
+        <div id="result-feedback" class="result-feedback">
+          <div class="result-icon" id="result-icon"></div>
+          <div class="result-points" id="result-points"></div>
+          <div class="result-detail" id="result-detail"></div>
+          <div id="streak-container"></div>
+          <div class="player-position" id="player-position"></div>
+        </div>
+
+        <div class="player-score-display">
+          <div class="score-label">ניקוד כולל</div>
+          <div class="score-value" id="total-score">0</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="gameover-screen" class="screen">
+      <div class="center">
+        <h1>סיום!</h1>
+        <div id="final-position" style="font-size: 4rem; margin: 20px 0;"></div>
+        <div class="player-score-display">
+          <div class="score-label">הניקוד הסופי שלכם</div>
+          <div class="score-value" id="final-score">0</div>
+        </div>
+        <p id="final-message" class="subtitle"></p>
+      </div>
+    </div>
+
+    <!-- Disconnected Screen -->
+    <div id="disconnect-screen" class="screen">
+      <div class="center">
+        <h2>החיבור נותק</h2>
+        <p id="disconnect-reason" class="subtitle"></p>
+        <a href="/player.html" class="btn btn-primary">חזרה</a>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/confetti.js"></script>
+  <script src="/js/player.js"></script>
+</body>
+</html>

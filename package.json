@@ -1,0 +1,17 @@
+{
+  "name": "mamad",
+  "version": "1.0.0",
+  "description": "משחק טריוויה לממ\"ד - Hebrew Trivia Game for the Shelter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.3"
+  }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ממ"ד - טריוויה בממ"ד</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <style>
+    .logo {
+      font-size: 5rem;
+      font-weight: 900;
+      color: var(--primary);
+      text-shadow: 0 4px 20px rgba(233, 69, 96, 0.4);
+      animation: popIn 0.6s ease-out;
+    }
+    .tagline {
+      font-size: 1.3rem;
+      color: var(--text-muted);
+      margin-top: -10px;
+    }
+    .home-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+      max-width: 400px;
+      margin-top: 20px;
+    }
+    .home-buttons .btn {
+      width: 100%;
+    }
+    .footer-note {
+      position: fixed;
+      bottom: 20px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="center">
+    <div class="logo">ממ"ד</div>
+    <p class="tagline">משחק טריוויה לזמן ההמתנה</p>
+
+    <div class="home-buttons">
+      <a href="/host.html" class="btn btn-primary btn-large">
+        הנחיית משחק
+      </a>
+      <a href="/player.html" class="btn btn-secondary btn-large">
+        הצטרפות למשחק
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    15 דקות של כיף בממ"ד
+  </div>
+</body>
+</html>

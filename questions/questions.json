@@ -1,0 +1,4346 @@
+[
+  {
+    "question": "באיזו מדינה נמצא המפל הגבוה ביותר בעולם - מפלי אנחל?",
+    "answers": [
+      "ונצואלה",
+      "ברזיל",
+      "קולומביה",
+      "ארגנטינה"
+    ],
+    "correctAnswer": 0,
+    "category": "geography",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהי המדינה היחידה בעולם שהדגל שלה אינו מלבני?",
+    "answers": [
+      "שוויץ",
+      "בהוטן",
+      "נפאל",
+      "יפן"
+    ],
+    "correctAnswer": 2,
+    "category": "geography",
+    "difficulty": "medium"
+  },
+  {
+    "question": "באיזו יבשת נמצא המדבר הגדול ביותר בעולם?",
+    "answers": [
+      "אפריקה",
+      "אסיה",
+      "אוסטרליה",
+      "אנטארקטיקה"
+    ],
+    "correctAnswer": 3,
+    "category": "geography",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהי העיר הצפופה ביותר בעולם?",
+    "answers": [
+      "טוקיו",
+      "מנילה",
+      "מומבאי",
+      "שנגחאי"
+    ],
+    "correctAnswer": 1,
+    "category": "geography",
+    "difficulty": "hard"
+  },
+  {
+    "question": "באיזו מדינה יש הכי הרבה אגמים בעולם?",
+    "answers": [
+      "קנדה",
+      "ארה\"ב",
+      "רוסיה",
+      "פינלנד"
+    ],
+    "correctAnswer": 0,
+    "category": "geography",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו ההר הגבוה ביותר בעולם?",
+    "answers": [
+      "K2",
+      "קנצ'נג'ונגה",
+      "הר אוורסט",
+      "מקאלו"
+    ],
+    "correctAnswer": 2,
+    "category": "geography",
+    "difficulty": "easy"
+  },
+  {
+    "question": "באיזו מדינה נמצאת חומת סין הגדולה?",
+    "answers": [
+      "יפן",
+      "מונגוליה",
+      "קוריאה",
+      "סין"
+    ],
+    "correctAnswer": 3,
+    "category": "geography",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהי המדינה הקטנה ביותר בעולם?",
+    "answers": [
+      "מונקו",
+      "הוותיקן",
+      "סן מרינו",
+      "ליכטנשטיין"
+    ],
+    "correctAnswer": 1,
+    "category": "geography",
+    "difficulty": "easy"
+  },
+  {
+    "question": "באיזו מדינה נמצא הנהר הארוך ביותר בעולם - הנילוס?",
+    "answers": [
+      "ברזיל",
+      "סין",
+      "הודו",
+      "מצרים"
+    ],
+    "correctAnswer": 3,
+    "category": "geography",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהו האוקיינוס העמוק ביותר בעולם?",
+    "answers": [
+      "השקט",
+      "ההודי",
+      "האטלנטי",
+      "הארקטי"
+    ],
+    "correctAnswer": 0,
+    "category": "geography",
+    "difficulty": "easy"
+  },
+  {
+    "question": "איזו מדינה נמצאת בשתי יבשות?",
+    "answers": [
+      "מצרים",
+      "טורקיה",
+      "רוסיה",
+      "כל התשובות נכונות"
+    ],
+    "correctAnswer": 3,
+    "category": "geography",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהי הבירה הגבוהה ביותר בעולם מעל פני הים?",
+    "answers": [
+      "קיטו, אקוודור",
+      "בוגוטה, קולומביה",
+      "לה פאס, בוליביה",
+      "אדיס אבבה, אתיופיה"
+    ],
+    "correctAnswer": 2,
+    "category": "geography",
+    "difficulty": "hard"
+  },
+  {
+    "question": "באיזו מדינה יש הכי הרבה הרי געש פעילים?",
+    "answers": [
+      "יפן",
+      "איסלנד",
+      "אינדונזיה",
+      "צ'ילה"
+    ],
+    "correctAnswer": 2,
+    "category": "geography",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מה שמו של המיצר שמפריד בין אירופה לאפריקה?",
+    "answers": [
+      "מיצר גיברלטר",
+      "מיצר הורמוז",
+      "מיצר בוספורוס",
+      "תעלת סואץ"
+    ],
+    "correctAnswer": 0,
+    "category": "geography",
+    "difficulty": "medium"
+  },
+  {
+    "question": "באיזו מדינה נמצא המקום הכי יבש בעולם - מדבר אטקמה?",
+    "answers": [
+      "מצרים",
+      "סעודיה",
+      "אוסטרליה",
+      "צ'ילה"
+    ],
+    "correctAnswer": 3,
+    "category": "geography",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מי בנה את הפירמידות בגיזה?",
+    "answers": [
+      "עבדים",
+      "חייזרים",
+      "פועלים מצריים בשכר",
+      "שבויי מלחמה"
+    ],
+    "correctAnswer": 2,
+    "category": "history",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהי האימפריה הגדולה ביותר בהיסטוריה מבחינת שטח?",
+    "answers": [
+      "האימפריה הרומית",
+      "האימפריה המונגולית",
+      "האימפריה הפרסית",
+      "האימפריה הבריטית"
+    ],
+    "correctAnswer": 3,
+    "category": "history",
+    "difficulty": "medium"
+  },
+  {
+    "question": "באיזו שנה הגיע קולומבוס לאמריקה?",
+    "answers": [
+      "1492",
+      "1482",
+      "1502",
+      "1512"
+    ],
+    "correctAnswer": 0,
+    "category": "history",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מי הייתה קליאופטרה?",
+    "answers": [
+      "מלכת רומא",
+      "מלכת יוון",
+      "מלכת מצרים",
+      "מלכת פרס"
+    ],
+    "correctAnswer": 2,
+    "category": "history",
+    "difficulty": "easy"
+  },
+  {
+    "question": "איזה עם המציא את הדמוקרטיה?",
+    "answers": [
+      "הרומאים",
+      "היוונים",
+      "המצרים",
+      "הפרסים"
+    ],
+    "correctAnswer": 1,
+    "category": "history",
+    "difficulty": "easy"
+  },
+  {
+    "question": "קליאופטרה חיה קרוב יותר בזמן לאיזה אירוע?",
+    "answers": [
+      "בניית הפירמידות",
+      "כיבוש אלכסנדר הגדול",
+      "ימי הביניים",
+      "הנחיתה על הירח"
+    ],
+    "correctAnswer": 3,
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהי המלחמה הקצרה ביותר בהיסטוריה?",
+    "answers": [
+      "מלחמת אנגליה-זנזיבר (38 דקות)",
+      "מלחמת ששת הימים",
+      "מלחמת הפוקלנד",
+      "מלחמת המפרץ"
+    ],
+    "correctAnswer": 0,
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "question": "באיזו שנה שקעה הטיטניק?",
+    "answers": [
+      "1905",
+      "1918",
+      "1912",
+      "1920"
+    ],
+    "correctAnswer": 2,
+    "category": "history",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מי היה הקיסר הרומי שהצית את רומא לפי האגדה?",
+    "answers": [
+      "יוליוס קיסר",
+      "אוגוסטוס",
+      "קליגולה",
+      "נירון"
+    ],
+    "correctAnswer": 3,
+    "category": "history",
+    "difficulty": "medium"
+  },
+  {
+    "question": "איזו תרופה פורצת דרך התגלתה במקרה על ידי אלכסנדר פלמינג?",
+    "answers": [
+      "פניצילין",
+      "אספירין",
+      "אינסולין",
+      "מורפיום"
+    ],
+    "correctAnswer": 0,
+    "category": "history",
+    "difficulty": "medium"
+  },
+  {
+    "question": "כמה שנים נמשכה מלחמת מאה השנים?",
+    "answers": [
+      "100 שנים",
+      "116 שנים",
+      "99 שנים",
+      "88 שנים"
+    ],
+    "correctAnswer": 1,
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מי היה המנהיג הראשון של ברית המועצות?",
+    "answers": [
+      "סטלין",
+      "טרוצקי",
+      "ברז'נייב",
+      "לנין"
+    ],
+    "correctAnswer": 3,
+    "category": "history",
+    "difficulty": "medium"
+  },
+  {
+    "question": "באיזו שנה הסתיימה מלחמת העולם השנייה?",
+    "answers": [
+      "1943",
+      "1944",
+      "1945",
+      "1946"
+    ],
+    "correctAnswer": 2,
+    "category": "history",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מי הייתה האישה הראשונה שזכתה בפרס נובל?",
+    "answers": [
+      "רוזלינד פרנקלין",
+      "מרי קירי",
+      "ברתה פון זוטנר",
+      "אירן ז'וליו-קירי"
+    ],
+    "correctAnswer": 1,
+    "category": "history",
+    "difficulty": "easy"
+  },
+  {
+    "question": "באיזה אירוע היסטורי הוצהרו זכויות האדם והאזרח לראשונה?",
+    "answers": [
+      "המהפכה האמריקאית",
+      "המגנה כרטא",
+      "המהפכה הצרפתית",
+      "חוקי חמורבי"
+    ],
+    "correctAnswer": 2,
+    "category": "history",
+    "difficulty": "hard"
+  },
+  {
+    "question": "כמה לבבות יש לתמנון?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correctAnswer": 2,
+    "category": "science",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו בעל החיים המהיר ביותר בעולם?",
+    "answers": [
+      "ברדלס",
+      "דג החרב",
+      "נץ נודד",
+      "אנטילופה"
+    ],
+    "correctAnswer": 2,
+    "category": "science",
+    "difficulty": "hard"
+  },
+  {
+    "question": "כמה אחוז מהאוקיינוס טרם נחקר?",
+    "answers": [
+      "כ-50%",
+      "כ-60%",
+      "כ-95%",
+      "כ-80%"
+    ],
+    "correctAnswer": 3,
+    "category": "science",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו כוכב הלכת החם ביותר במערכת השמש?",
+    "answers": [
+      "נוגה",
+      "כוכב חמה",
+      "מאדים",
+      "צדק"
+    ],
+    "correctAnswer": 0,
+    "category": "science",
+    "difficulty": "hard"
+  },
+  {
+    "question": "איזה בעל חיים יכול לשרוד בחלל?",
+    "answers": [
+      "מדוזה",
+      "עקרב",
+      "ג'וק",
+      "דוב מים (טרדיגרדה)"
+    ],
+    "correctAnswer": 3,
+    "category": "science",
+    "difficulty": "medium"
+  },
+  {
+    "question": "כמה זמן לוקח לאור השמש להגיע לכדור הארץ?",
+    "answers": [
+      "8 דקות",
+      "1 שעה",
+      "1 שנת אור",
+      "24 שעות"
+    ],
+    "correctAnswer": 0,
+    "category": "science",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו החומר הנפוץ ביותר בגוף האדם?",
+    "answers": [
+      "פחמן",
+      "חמצן",
+      "מים",
+      "סידן"
+    ],
+    "correctAnswer": 2,
+    "category": "science",
+    "difficulty": "easy"
+  },
+  {
+    "question": "איזה דינוזאור היה הגדול ביותר?",
+    "answers": [
+      "טירנוזאורוס רקס",
+      "ארגנטינוזאורוס",
+      "ברכיוזאורוס",
+      "ספינוזאורוס"
+    ],
+    "correctAnswer": 1,
+    "category": "science",
+    "difficulty": "hard"
+  },
+  {
+    "question": "כמה תשקול כפית של חומר מכוכב נייטרונים על כדור הארץ?",
+    "answers": [
+      "כטון",
+      "כאלף טון",
+      "כמיליון טון",
+      "כמיליארד טון"
+    ],
+    "correctAnswer": 3,
+    "category": "science",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהו בעל החיים היחיד שלא יכול לקפוץ?",
+    "answers": [
+      "פיל",
+      "היפופוטם",
+      "קרנף",
+      "עצלן"
+    ],
+    "correctAnswer": 0,
+    "category": "science",
+    "difficulty": "medium"
+  },
+  {
+    "question": "כמה עיניים יש לדבורה?",
+    "answers": [
+      "2",
+      "3",
+      "5",
+      "8"
+    ],
+    "correctAnswer": 2,
+    "category": "science",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מי המציא את הנורה החשמלית?",
+    "answers": [
+      "ניקולה טסלה",
+      "בנג'מין פרנקלין",
+      "תומאס אדיסון",
+      "ג'יימס וואט"
+    ],
+    "correctAnswer": 2,
+    "category": "science",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהי הטמפרטורה של ליבת השמש בקירוב?",
+    "answers": [
+      "1 מיליון מעלות",
+      "15 מיליון מעלות",
+      "5 מיליון מעלות",
+      "100 מיליון מעלות"
+    ],
+    "correctAnswer": 1,
+    "category": "science",
+    "difficulty": "hard"
+  },
+  {
+    "question": "כמה שנים חיו הדינוזאורים על כדור הארץ?",
+    "answers": [
+      "כ-10 מיליון שנה",
+      "כ-50 מיליון שנה",
+      "כ-165 מיליון שנה",
+      "כ-500 מיליון שנה"
+    ],
+    "correctAnswer": 2,
+    "category": "science",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו הגז העיקרי באטמוספרה של כדור הארץ?",
+    "answers": [
+      "חמצן",
+      "פחמן דו-חמצני",
+      "ארגון",
+      "חנקן"
+    ],
+    "correctAnswer": 3,
+    "category": "science",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהו שמו של הגיבור הירוק בסרט 'שרק'?",
+    "answers": [
+      "פיונה",
+      "שרק",
+      "חמור",
+      "לורד פרקוואד"
+    ],
+    "correctAnswer": 1,
+    "category": "popculture",
+    "difficulty": "easy"
+  },
+  {
+    "question": "באיזו שנה יצא הסרט הראשון של הארי פוטר?",
+    "answers": [
+      "1999",
+      "2000",
+      "2001",
+      "2002"
+    ],
+    "correctAnswer": 2,
+    "category": "popculture",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו שמו של כוכב הלכת של סופרמן?",
+    "answers": [
+      "קריפטון",
+      "אסגארד",
+      "טיטאן",
+      "וולקן"
+    ],
+    "correctAnswer": 0,
+    "category": "popculture",
+    "difficulty": "easy"
+  },
+  {
+    "question": "איזה משחק וידאו הוא הנמכר ביותר בכל הזמנים?",
+    "answers": [
+      "GTA V",
+      "Tetris",
+      "Wii Sports",
+      "Minecraft"
+    ],
+    "correctAnswer": 3,
+    "category": "popculture",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מי ביים את סרט 'צעצוע של סיפור' (Toy Story)?",
+    "answers": [
+      "סטיבן ספילברג",
+      "ג'ון לאסטר",
+      "וולט דיסני",
+      "טים ברטון"
+    ],
+    "correctAnswer": 1,
+    "category": "popculture",
+    "difficulty": "hard"
+  },
+  {
+    "question": "איזה גיבור על נושך על ידי עכביש?",
+    "answers": [
+      "באטמן",
+      "האלק",
+      "וולברין",
+      "ספיידרמן"
+    ],
+    "correctAnswer": 3,
+    "category": "popculture",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהו שמו של הרובוט בסרט 'WALL-E'?",
+    "answers": [
+      "WALL-E",
+      "R2-D2",
+      "EVE",
+      "BAYMAX"
+    ],
+    "correctAnswer": 0,
+    "category": "popculture",
+    "difficulty": "easy"
+  },
+  {
+    "question": "באיזה סרט דיסני הדמות הראשית הופכת לצפרדע?",
+    "answers": [
+      "שרק",
+      "מפלצות בע\"מ",
+      "הנסיכה והצפרדע",
+      "אנסטסיה"
+    ],
+    "correctAnswer": 2,
+    "category": "popculture",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מי מבין הבאים הוא יוטיובר שהגיע ליותר מ-200 מיליון מנויים?",
+    "answers": [
+      "PewDiePie",
+      "MrBeast",
+      "Markiplier",
+      "Logan Paul"
+    ],
+    "correctAnswer": 1,
+    "category": "popculture",
+    "difficulty": "medium"
+  },
+  {
+    "question": "באיזו סדרה מופיעה הדמות וולטר ווייט?",
+    "answers": [
+      "בית הקלפים",
+      "שורשים",
+      "Better Call Saul",
+      "Breaking Bad"
+    ],
+    "correctAnswer": 3,
+    "category": "popculture",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהי המילה 'יאללה' בסלנג ישראלי?",
+    "answers": [
+      "שלום",
+      "תודה",
+      "בוא נלך / קדימה",
+      "סליחה"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהי חברת ההייטק הישראלית שנמכרה בסכום הגבוה ביותר?",
+    "answers": [
+      "Waze",
+      "Wix",
+      "Mobileye",
+      "Check Point"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהו שמו של מערך ההגנה הישראלי נגד רקטות?",
+    "answers": [
+      "כיפת ברזל",
+      "חץ",
+      "שרביט קסמים",
+      "פטריות"
+    ],
+    "correctAnswer": 0,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהו הכינוי של תל אביב?",
+    "answers": [
+      "העיר הלבנה",
+      "העיר שלא ישנה",
+      "עיר ללא הפסקה",
+      "שתי התשובות הראשונות"
+    ],
+    "correctAnswer": 3,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו מאכל הרחוב הפופולרי ביותר בישראל?",
+    "answers": [
+      "שווארמה",
+      "סביח",
+      "בורקס",
+      "פלאפל"
+    ],
+    "correctAnswer": 3,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "כמה זמן נמשך השירות הצבאי לגברים בצה\"ל (נכון ל-2024)?",
+    "answers": [
+      "שנתיים",
+      "שנתיים ושמונה חודשים",
+      "שנתיים וחצי",
+      "שלוש שנים"
+    ],
+    "correctAnswer": 1,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מה המשמעות של הסלנג הישראלי 'חבל על הזמן'?",
+    "answers": [
+      "מדהים / מעולה",
+      "בזבוז זמן",
+      "אין לי זמן",
+      "עוד מעט"
+    ],
+    "correctAnswer": 0,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "באיזו עיר בישראל נמצא שוק הכרמל?",
+    "answers": [
+      "ירושלים",
+      "חיפה",
+      "באר שבע",
+      "תל אביב"
+    ],
+    "correctAnswer": 3,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהו הפיתוח הישראלי שמשמש להשקיית שדות ברחבי העולם?",
+    "answers": [
+      "ממטרה",
+      "טפטפת",
+      "צינור גמיש",
+      "משאבת מים"
+    ],
+    "correctAnswer": 1,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מה המשמעות של הביטוי הצבאי 'ג'ובניק'?",
+    "answers": [
+      "חייל קרבי",
+      "מפקד",
+      "חייל שמשרת בתפקיד לא קרבי",
+      "חייל בודד"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מה הומצא קודם - מצית או גפרורים?",
+    "answers": [
+      "גפרורים",
+      "מצית",
+      "שניהם באותו זמן",
+      "אף אחד - שניהם טבעיים"
+    ],
+    "correctAnswer": 1,
+    "category": "general",
+    "difficulty": "hard"
+  },
+  {
+    "question": "כמה זמן יכול גמל לשרוד בלי מים?",
+    "answers": [
+      "3 ימים",
+      "שבוע",
+      "עד שבועיים",
+      "חודש"
+    ],
+    "correctAnswer": 2,
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו הצבע הראשון שתינוק מזהה?",
+    "answers": [
+      "אדום",
+      "כחול",
+      "ירוק",
+      "צהוב"
+    ],
+    "correctAnswer": 0,
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "question": "כמה פעמים ביום מחוגי השעון חופפים?",
+    "answers": [
+      "12",
+      "22",
+      "24",
+      "11"
+    ],
+    "correctAnswer": 1,
+    "category": "general",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהו הפרי הנמכר ביותר בעולם?",
+    "answers": [
+      "תפוח",
+      "תפוז",
+      "ענבים",
+      "בננה"
+    ],
+    "correctAnswer": 3,
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מה חזק יותר - עקיצת דבורה או עקיצת צרעה?",
+    "answers": [
+      "דבורה",
+      "צרעה",
+      "שתיהן זהות",
+      "תלוי בסוג"
+    ],
+    "correctAnswer": 1,
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "question": "כמה שנים ישן אדם ממוצע במהלך חייו?",
+    "answers": [
+      "כ-15 שנים",
+      "כ-20 שנים",
+      "כ-25 שנים",
+      "כ-30 שנים"
+    ],
+    "correctAnswer": 2,
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו המספר הכי נפוץ שאנשים בוחרים כשמבקשים מהם לבחור מספר בין 1 ל-10?",
+    "answers": [
+      "3",
+      "5",
+      "9",
+      "7"
+    ],
+    "correctAnswer": 3,
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מה הומצא קודם - אופניים או מכונית?",
+    "answers": [
+      "אופניים",
+      "מכונית",
+      "שניהם באותה שנה",
+      "אף אחד"
+    ],
+    "correctAnswer": 0,
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "question": "כמה אחוז מהמים על כדור הארץ הם מים מתוקים?",
+    "answers": [
+      "כ-3%",
+      "כ-10%",
+      "כ-25%",
+      "כ-50%"
+    ],
+    "correctAnswer": 0,
+    "category": "general",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהי השפה הנפוצה ביותר בעולם לפי מספר דוברי שפת אם?",
+    "answers": [
+      "אנגלית",
+      "ספרדית",
+      "מנדרינית",
+      "הינדי"
+    ],
+    "correctAnswer": 2,
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהו האימוג'י הנפוץ ביותר בעולם?",
+    "answers": [
+      "לב אדום",
+      "פרצוף צוחק עם דמעות",
+      "אגודל למעלה",
+      "פרצוף מחייך"
+    ],
+    "correctAnswer": 1,
+    "category": "general",
+    "difficulty": "easy"
+  },
+  {
+    "question": "כמה דבש מייצרת דבורה אחת במהלך כל חייה?",
+    "answers": [
+      "כ-100 גרם",
+      "כ-1 קילוגרם",
+      "כ-10 גרם",
+      "כחצי כפית (כ-1.5 גרם)"
+    ],
+    "correctAnswer": 3,
+    "category": "general",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהו הצבע שלא קיים בטבע בפרחים באופן טבעי?",
+    "answers": [
+      "שחור מוחלט",
+      "כחול",
+      "ירוק",
+      "סגול"
+    ],
+    "correctAnswer": 0,
+    "category": "general",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהו המכשיר הנמכר ביותר בהיסטוריה?",
+    "answers": [
+      "אייפון",
+      "קוביה הונגרית",
+      "נוקיה 1100",
+      "פלייסטיישן"
+    ],
+    "correctAnswer": 2,
+    "category": "general",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהו השם הנוסף של חג השבועות?",
+    "answers": [
+      "חג האורים",
+      "חג האביב",
+      "חג הגשמים",
+      "חג הקציר"
+    ],
+    "correctAnswer": 3,
+    "category": "holidays",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מה תוקעים בראש השנה?",
+    "answers": [
+      "חצוצרה",
+      "שופר",
+      "חליל",
+      "תוף"
+    ],
+    "correctAnswer": 1,
+    "category": "holidays",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהו הלילה הראשון של פסח נקרא?",
+    "answers": [
+      "קידוש",
+      "ליל הסדר",
+      "הבדלה",
+      "ליל שימורים"
+    ],
+    "correctAnswer": 1,
+    "category": "holidays",
+    "difficulty": "easy"
+  },
+  {
+    "question": "איזה פרי אוכלים בראש השנה לסימן טוב?",
+    "answers": [
+      "ענבים",
+      "אבטיח",
+      "תות",
+      "תפוח בדבש"
+    ],
+    "correctAnswer": 3,
+    "category": "holidays",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מה מניחים על הדלת בבית יהודי?",
+    "answers": [
+      "מזוזה",
+      "מפתח",
+      "עין כחולה",
+      "חמסה"
+    ],
+    "correctAnswer": 0,
+    "category": "holidays",
+    "difficulty": "easy"
+  },
+  {
+    "question": "באיזה חג בונים סוכה?",
+    "answers": [
+      "פסח",
+      "סוכות",
+      "שבועות",
+      "פורים"
+    ],
+    "correctAnswer": 1,
+    "category": "holidays",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מה עושים ביום כיפור?",
+    "answers": [
+      "חוגגים",
+      "מדליקים נרות חנוכה",
+      "אוכלים מצות",
+      "צמים"
+    ],
+    "correctAnswer": 3,
+    "category": "holidays",
+    "difficulty": "easy"
+  },
+  {
+    "question": "כמה כוסות יין שותים בליל הסדר?",
+    "answers": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "category": "holidays",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהי המגילה שקוראים בפורים?",
+    "answers": [
+      "מגילת רות",
+      "מגילת איכה",
+      "מגילת שיר השירים",
+      "מגילת אסתר"
+    ],
+    "correctAnswer": 3,
+    "category": "holidays",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהם ארבעת המינים בסוכות?",
+    "answers": [
+      "לולב, אתרוג, הדס, ערבה",
+      "לולב, תמר, זית, רימון",
+      "אתרוג, תפוח, ערבה, הדס",
+      "לולב, אתרוג, דקל, ערבה"
+    ],
+    "correctAnswer": 0,
+    "category": "holidays",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהו החג שבו מתחפשים?",
+    "answers": [
+      "חנוכה",
+      "פורים",
+      "ל\"ג בעומר",
+      "שמחת תורה"
+    ],
+    "correctAnswer": 1,
+    "category": "holidays",
+    "difficulty": "medium"
+  },
+  {
+    "question": "כמה ימים נמשכת ספירת העומר?",
+    "answers": [
+      "33",
+      "40",
+      "49",
+      "50"
+    ],
+    "correctAnswer": 2,
+    "category": "holidays",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מה מדליקים בערב שבת?",
+    "answers": [
+      "אבוקה",
+      "לפיד",
+      "נרות",
+      "מדורה"
+    ],
+    "correctAnswer": 2,
+    "category": "holidays",
+    "difficulty": "medium"
+  },
+  {
+    "question": "איזו תפילה אומרים רק ביום כיפור?",
+    "answers": [
+      "שחרית",
+      "מנחה",
+      "ערבית",
+      "נעילה"
+    ],
+    "correctAnswer": 3,
+    "category": "holidays",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מה שם הארוחה שלפני צום יום כיפור?",
+    "answers": [
+      "סעודה מפסקת",
+      "סעודה שלישית",
+      "מלווה מלכה",
+      "סעודת מצווה"
+    ],
+    "correctAnswer": 0,
+    "category": "holidays",
+    "difficulty": "medium"
+  },
+  {
+    "question": "באיזה חודש עברי חוגגים את חנוכה?",
+    "answers": [
+      "תשרי",
+      "שבט",
+      "ניסן",
+      "כסלו"
+    ],
+    "correctAnswer": 3,
+    "category": "holidays",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהי ההפטרה?",
+    "answers": [
+      "קריאה מספר תהילים",
+      "קריאה ממגילת אסתר",
+      "קריאה מהנביאים",
+      "קריאה מהתלמוד"
+    ],
+    "correctAnswer": 2,
+    "category": "holidays",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מה שם הטקס שבו מסיימים את קריאת התורה ומתחילים מחדש?",
+    "answers": [
+      "שמחת תורה",
+      "שבת בראשית",
+      "שבת חזון",
+      "שבת שובה"
+    ],
+    "correctAnswer": 0,
+    "category": "holidays",
+    "difficulty": "hard"
+  },
+  {
+    "question": "כמה מסכתות יש בתלמוד הבבלי?",
+    "answers": [
+      "37",
+      "40",
+      "63",
+      "54"
+    ],
+    "correctAnswer": 0,
+    "category": "holidays",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהו ה'קטל' בליל הסדר?",
+    "answers": [
+      "סימני הסדר",
+      "שירה בסוף ההגדה",
+      "קריאת שמע",
+      "ברכת המזון"
+    ],
+    "correctAnswer": 0,
+    "category": "holidays",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהי העיר הגדולה ביותר בישראל מבחינת אוכלוסייה?",
+    "answers": [
+      "תל אביב",
+      "חיפה",
+      "ירושלים",
+      "ראשון לציון"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מה שם המדבר הגדול בדרום ישראל?",
+    "answers": [
+      "מדבר יהודה",
+      "ערבה",
+      "מדבר סיני",
+      "מדבר הנגב"
+    ],
+    "correctAnswer": 3,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מה שם הנמל התעופה הבינלאומי העיקרי בישראל?",
+    "answers": [
+      "נמל התעופה רמון",
+      "נתב\"ג",
+      "שדה דב",
+      "נמל התעופה חיפה"
+    ],
+    "correctAnswer": 1,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "איזה ים נמצא במערב ישראל?",
+    "answers": [
+      "ים סוף",
+      "ים המלח",
+      "הים התיכון",
+      "הכנרת"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהו צבע הדגל של ישראל?",
+    "answers": [
+      "כחול ולבן",
+      "אדום ולבן",
+      "ירוק ולבן",
+      "כחול וצהוב"
+    ],
+    "correctAnswer": 0,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מה השם של הפרלמנט הישראלי?",
+    "answers": [
+      "סנאט",
+      "כנסת",
+      "קונגרס",
+      "מועצה"
+    ],
+    "correctAnswer": 1,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מהו הצבא של ישראל נקרא בקיצור?",
+    "answers": [
+      "צה\"ל",
+      "מג\"ב",
+      "שב\"כ",
+      "מוסד"
+    ],
+    "correctAnswer": 0,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "באיזו עיר נמצא שוק הכרמל?",
+    "answers": [
+      "ירושלים",
+      "תל אביב",
+      "חיפה",
+      "באר שבע"
+    ],
+    "correctAnswer": 1,
+    "category": "israel",
+    "difficulty": "easy"
+  },
+  {
+    "question": "מה שם האגם המתוק היחיד בישראל?",
+    "answers": [
+      "ים המלח",
+      "ים סוף",
+      "אגם ירוחם",
+      "הכנרת"
+    ],
+    "correctAnswer": 3,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מיהו הנשיא הראשון של מדינת ישראל?",
+    "answers": [
+      "חיים וייצמן",
+      "דוד בן-גוריון",
+      "יצחק בן-צבי",
+      "זלמן שזר"
+    ],
+    "correctAnswer": 0,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מה שם הרכבת הקלה בירושלים?",
+    "answers": [
+      "מטרונית",
+      "רכבל",
+      "הרכבת הקלה",
+      "הקו האדום"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "באיזו שנה התקיימה מלחמת ששת הימים?",
+    "answers": [
+      "1956",
+      "1973",
+      "1967",
+      "1982"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מה שם המצודה ההיסטורית שנמצאת ליד ים המלח?",
+    "answers": [
+      "מצדה",
+      "מצודת כוכב הירדן",
+      "מבצר נמרוד",
+      "מצודת יחיעם"
+    ],
+    "correctAnswer": 0,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מהי תעשיית ההיי-טק מכונה בישראל?",
+    "answers": [
+      "עמק הזהב",
+      "עמק הסיליקון",
+      "אומה של סטארט-אפ",
+      "עיר החדשנות"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "כמה חברים יש בכנסת ישראל?",
+    "answers": [
+      "100",
+      "150",
+      "120",
+      "80"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מה שם המערה הגדולה ביותר בישראל?",
+    "answers": [
+      "מערת המכפלה",
+      "מערת קשת",
+      "מערות בית גוברין",
+      "מערת הנטיפים"
+    ],
+    "correctAnswer": 3,
+    "category": "israel",
+    "difficulty": "medium"
+  },
+  {
+    "question": "מיהו הישראלי שזכה בפרס נובל לכלכלה בשנת 2002?",
+    "answers": [
+      "רוברט אומן",
+      "אריה ורשל",
+      "עדה יונת",
+      "דניאל כהנמן"
+    ],
+    "correctAnswer": 3,
+    "category": "israel",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהו שמו של הלוויין הראשון שישראל שיגרה לחלל?",
+    "answers": [
+      "עמוס-1",
+      "תקשורת-1",
+      "אופק-1",
+      "ארוס-1"
+    ],
+    "correctAnswer": 2,
+    "category": "israel",
+    "difficulty": "hard"
+  },
+  {
+    "question": "באיזו שנה נחתם הסכם השלום בין ישראל למצרים?",
+    "answers": [
+      "1977",
+      "1982",
+      "1974",
+      "1979"
+    ],
+    "correctAnswer": 3,
+    "category": "israel",
+    "difficulty": "hard"
+  },
+  {
+    "question": "מהו המכתש הגדול ביותר בנגב?",
+    "answers": [
+      "מכתש רמון",
+      "המכתש הגדול",
+      "המכתש הקטן",
+      "מכתש הר עריף"
+    ],
+    "correctAnswer": 0,
+    "category": "israel",
+    "difficulty": "hard"
+  },
+  {
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "מהי בירת צרפת?",
+    "answers": [
+      "לונדון",
+      "פריז",
+      "מדריד",
+      "רומא"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "באיזה יבשת נמצאת מדינת ברזיל?",
+    "answers": [
+      "אפריקה",
+      "אסיה",
+      "דרום אמריקה",
+      "אירופה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "מהו הנהר הארוך בעולם?",
+    "answers": [
+      "הנילוס",
+      "האמזונס",
+      "המיסיסיפי",
+      "הינגצה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "איזו מדינה היא הגדולה ביותר בעולם לפי שטח?",
+    "answers": [
+      "קנדה",
+      "סין",
+      "ארצות הברית",
+      "רוסיה"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "באיזה אוקיינוס נמצא האי מדגסקר?",
+    "answers": [
+      "האוקיינוס השקט",
+      "האוקיינוס ההודי",
+      "האוקיינוס האטלנטי",
+      "הים התיכון"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "מהי הבירה של יפן?",
+    "answers": [
+      "טוקיו",
+      "אוסקה",
+      "קיוטו",
+      "הירושימה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "geography",
+    "difficulty": "easy",
+    "question": "איזו מדינה מוקפת כולה בשטח דרום אפריקה?",
+    "answers": [
+      "סווזילנד",
+      "מוזמביק",
+      "לסוטו",
+      "בוטסוונה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "מהו ההר הגבוה ביותר באפריקה?",
+    "answers": [
+      "הר קניה",
+      "הר קילימנג'רו",
+      "הר אלגון",
+      "הר סטנלי"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "כמה מדינות גובלות בגרמניה?",
+    "answers": [
+      "שבע",
+      "שמונה",
+      "תשע",
+      "שש"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "באיזו מדינה נמצא מפל האנחל הגבוה בעולם?",
+    "answers": [
+      "ברזיל",
+      "ונצואלה",
+      "קולומביה",
+      "ארגנטינה"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "מהי הבירה של אוסטרליה?",
+    "answers": [
+      "סידני",
+      "מלבורן",
+      "קנברה",
+      "בריסביין"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "איזו מדינה חולקת את הגבול היבשתי הארוך ביותר בעולם עם מדינה אחרת?",
+    "answers": [
+      "קנדה וארצות הברית",
+      "רוסיה וקזחסטן",
+      "ארגנטינה וצ'ילה",
+      "סין ומונגוליה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "מהי המדבר הגדולה ביותר בעולם?",
+    "answers": [
+      "סהרה",
+      "גובי",
+      "אנטארקטיקה",
+      "ערב"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "באיזו מדינה נמצא הר אררט?",
+    "answers": [
+      "ארמניה",
+      "גאורגיה",
+      "איראן",
+      "טורקיה"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "כמה מדינות יש ביבשת אפריקה?",
+    "answers": [
+      "48",
+      "54",
+      "42",
+      "60"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "geography",
+    "difficulty": "medium",
+    "question": "מהו הים הנמוך ביותר בעולם?",
+    "answers": [
+      "ים המלח",
+      "ים כנרת",
+      "ים ערל",
+      "הים השחור"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "מהי הבירה של מונגוליה?",
+    "answers": [
+      "דרנבאטר",
+      "אולן באטור",
+      "ארדנט",
+      "צ'ויבלסן"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "איזה מיצר מפריד בין אירופה לאפריקה?",
+    "answers": [
+      "מיצר הבוספורוס",
+      "מיצר הורמוז",
+      "מיצר גיברלטר",
+      "מיצר מלאקה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "מהו האי הגדול ביותר בים התיכון?",
+    "answers": [
+      "סרדיניה",
+      "קורסיקה",
+      "כרתים",
+      "סיציליה"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "באיזו מדינה נמצאת העיר טימבוקטו?",
+    "answers": [
+      "מאלי",
+      "ניז'ר",
+      "בורקינה פאסו",
+      "סנגל"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "מהו שמו של הנקודה העמוקה ביותר באוקיינוס?",
+    "answers": [
+      "שוחת טונגה",
+      "שוחת פיליפינים",
+      "תעלת מריאנה",
+      "שוחת יפן"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "איזו מדינה הייתה ידועה בעבר בשם פרס?",
+    "answers": [
+      "עיראק",
+      "איראן",
+      "אפגניסטן",
+      "טורקמניסטן"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "מהי העיר הצפונית ביותר בעולם עם אוכלוסייה של מעל 100,000 תושבים?",
+    "answers": [
+      "טרומסו",
+      "מורמנסק",
+      "נורילסק",
+      "רייקיאוויק"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "geography",
+    "difficulty": "hard",
+    "question": "כמה אזורי זמן יש ברוסיה?",
+    "answers": [
+      "9",
+      "11",
+      "7",
+      "13"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "history",
+    "difficulty": "easy",
+    "question": "באיזו שנה הוכרזה מדינת ישראל?",
+    "answers": [
+      "1945",
+      "1950",
+      "1948",
+      "1946"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "history",
+    "difficulty": "easy",
+    "question": "מי היה הנשיא הראשון של ארצות הברית?",
+    "answers": [
+      "תומאס ג'פרסון",
+      "ג'ורג' וושינגטון",
+      "בנג'מין פרנקלין",
+      "ג'ון אדמס"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "history",
+    "difficulty": "easy",
+    "question": "באיזו מדינה פרצה המהפכה הצרפתית?",
+    "answers": [
+      "אנגליה",
+      "גרמניה",
+      "צרפת",
+      "ספרד"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "history",
+    "difficulty": "easy",
+    "question": "מי כתב את 'יומנה של נערה' בזמן מלחמת העולם השנייה?",
+    "answers": [
+      "אנה פרנק",
+      "חנה סנש",
+      "אסתר הילסום",
+      "רוזה לוקסמבורג"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "history",
+    "difficulty": "easy",
+    "question": "מהו השם העברי של כותל המערבי?",
+    "answers": [
+      "כותל הדמעות",
+      "קיר שלמה",
+      "הכותל המערבי",
+      "כותל הקודש"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "history",
+    "difficulty": "medium",
+    "question": "באיזו שנה נפלה חומת ברלין?",
+    "answers": [
+      "1987",
+      "1991",
+      "1985",
+      "1989"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "history",
+    "difficulty": "medium",
+    "question": "מי היה ראש הממשלה הראשון של ישראל?",
+    "answers": [
+      "דוד בן גוריון",
+      "חיים וייצמן",
+      "משה שרת",
+      "לוי אשכול"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "history",
+    "difficulty": "medium",
+    "question": "איזו אימפריה שלטה בירושלים לפני הכיבוש הבריטי?",
+    "answers": [
+      "האימפריה הצרפתית",
+      "האימפריה הרוסית",
+      "האימפריה העות'מאנית",
+      "האימפריה הפרסית"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "history",
+    "difficulty": "medium",
+    "question": "באיזו שנה התרחשה מלחמת ששת הימים?",
+    "answers": [
+      "1967",
+      "1973",
+      "1956",
+      "1965"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "history",
+    "difficulty": "medium",
+    "question": "מי היה המנהיג שהוביל את מצעד המלח בהודו?",
+    "answers": [
+      "ג'וואהרלאל נהרו",
+      "סובהאס צ'נדרה בוס",
+      "רבינדרנאט טאגור",
+      "מהטמה גנדי"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "history",
+    "difficulty": "medium",
+    "question": "באיזו שנה הגיע כריסטופר קולומבוס לאמריקה?",
+    "answers": [
+      "1498",
+      "1492",
+      "1488",
+      "1500"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "history",
+    "difficulty": "medium",
+    "question": "מה היה שמו של ספינת הדגל של הצי הספרדי שנשלח לתקוף את אנגליה ב-1588?",
+    "answers": [
+      "הארמדה הספרדית",
+      "האינוויסיבל",
+      "הסנטה מריה",
+      "הגרנד פלוטה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "history",
+    "difficulty": "medium",
+    "question": "איזה אירוע התרחש ב-11 בספטמבר 2001?",
+    "answers": [
+      "רעידת אדמה ביפן",
+      "שיגור חללית לחלל",
+      "פיגועי הטרור במגדלי התאומים",
+      "הצונאמי בדרום מזרח אסיה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "history",
+    "difficulty": "medium",
+    "question": "מי גילה את הפניצילין?",
+    "answers": [
+      "לואי פסטר",
+      "אלכסנדר פלמינג",
+      "רוברט קוך",
+      "אדוארד ג'נר"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "history",
+    "difficulty": "hard",
+    "question": "מי היה הקיסר הרומי שהעניק אזרחות לכל תושבי האימפריה?",
+    "answers": [
+      "אוגוסטוס",
+      "נירון",
+      "קרקלה",
+      "טריאנוס"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "history",
+    "difficulty": "hard",
+    "question": "באיזו קרב הביס נפוליאון סופית ב-1815?",
+    "answers": [
+      "קרב אוסטרליץ",
+      "קרב טרפלגר",
+      "קרב ליפסיג",
+      "קרב ווטרלו"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "history",
+    "difficulty": "hard",
+    "question": "מהו שמו של ההסכם שחילק את אפריקה בין המעצמות האירופיות?",
+    "answers": [
+      "ועידת ברלין",
+      "הסכם ורסאי",
+      "חוזה ווסטפליה",
+      "ועידת וינה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "history",
+    "difficulty": "hard",
+    "question": "מי היה מלך יהודה שבנה את בית המקדש הראשון?",
+    "answers": [
+      "דוד",
+      "שלמה",
+      "חזקיהו",
+      "יאשיהו"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "history",
+    "difficulty": "hard",
+    "question": "באיזו שנה כבש הסולטן מחמד השני את קונסטנטינופול?",
+    "answers": [
+      "1435",
+      "1461",
+      "1453",
+      "1447"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "history",
+    "difficulty": "hard",
+    "question": "איזו שושלת שלטה בסין במהלך בניית רוב החומה הגדולה?",
+    "answers": [
+      "שושלת האן",
+      "שושלת הטאנג",
+      "שושלת הסונג",
+      "שושלת המינג"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "history",
+    "difficulty": "hard",
+    "question": "מי היה מפקד הכוחות היהודיים במרד בר כוכבא?",
+    "answers": [
+      "שמעון בר כוכבא",
+      "רבי עקיבא",
+      "יהודה המכבי",
+      "יוחנן מגוש חלב"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "history",
+    "difficulty": "hard",
+    "question": "באיזו שנה הוקמה מדינת העבדים הראשונה החופשית בהאיטי?",
+    "answers": [
+      "1791",
+      "1810",
+      "1804",
+      "1798"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "science",
+    "difficulty": "easy",
+    "question": "מהו כוכב הלכת הגדול ביותר במערכת השמש?",
+    "answers": [
+      "צדק",
+      "שבתאי",
+      "אורנוס",
+      "נפטון"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "science",
+    "difficulty": "easy",
+    "question": "כמה עצמות יש בגוף האדם הבוגר?",
+    "answers": [
+      "206",
+      "300",
+      "180",
+      "256"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "science",
+    "difficulty": "easy",
+    "question": "מהו היסוד הכימי הנפוץ ביותר ביקום?",
+    "answers": [
+      "חמצן",
+      "פחמן",
+      "הליום",
+      "מימן"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "easy",
+    "question": "איזה בעל חיים הוא היונק הגדול ביותר בעולם?",
+    "answers": [
+      "לוויתן כחול",
+      "כריש לוויתן",
+      "פיל אפריקאי",
+      "ג'ירפה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "science",
+    "difficulty": "easy",
+    "question": "מהי הטמפרטורה שבה מים רותחים בגובה פני הים?",
+    "answers": [
+      "100 מעלות",
+      "110 מעלות",
+      "90 מעלות",
+      "80 מעלות"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "science",
+    "difficulty": "easy",
+    "question": "כמה רגליים יש לעכביש?",
+    "answers": [
+      "6",
+      "10",
+      "12",
+      "8"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "easy",
+    "question": "מהו הגז שצמחים סופגים מהאוויר בתהליך הפוטוסינתזה?",
+    "answers": [
+      "פחמן דו-חמצני",
+      "חנקן",
+      "חמצן",
+      "מימן"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "science",
+    "difficulty": "medium",
+    "question": "מהי מהירות האור בקירוב?",
+    "answers": [
+      "300,000 קמ\"ש",
+      "3,000,000 ק\"מ לשנייה",
+      "150,000 ק\"מ לשנייה",
+      "300,000 ק\"מ לשנייה"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "medium",
+    "question": "איזה כוכב לכת מכונה 'כוכב הלכת האדום'?",
+    "answers": [
+      "מאדים",
+      "צדק",
+      "נוגה",
+      "כוכב חמה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "science",
+    "difficulty": "medium",
+    "question": "מהו האיבר הגדול ביותר בגוף האדם?",
+    "answers": [
+      "הכבד",
+      "המוח",
+      "הריאות",
+      "העור"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "medium",
+    "question": "מהו החומר הקשה ביותר בטבע?",
+    "answers": [
+      "טיטניום",
+      "פלדה",
+      "קוורץ",
+      "יהלום"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "medium",
+    "question": "איזה גז מהווה את רוב האטמוספרה של כדור הארץ?",
+    "answers": [
+      "חמצן",
+      "חנקן",
+      "פחמן דו-חמצני",
+      "ארגון"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "science",
+    "difficulty": "medium",
+    "question": "מה שמו של תהליך הפיכת נוזל לגז?",
+    "answers": [
+      "עיבוי",
+      "היתוך",
+      "הקפאה",
+      "התאדות"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "medium",
+    "question": "איזו חיה יכולה לשנות את צבעה כדי להתמזג עם הסביבה?",
+    "answers": [
+      "לטאה ירוקה",
+      "זיקית",
+      "גקו",
+      "איגואנה"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "science",
+    "difficulty": "medium",
+    "question": "מהו המרחק הממוצע בין כדור הארץ לירח?",
+    "answers": [
+      "384,400 ק\"מ",
+      "150,000 ק\"מ",
+      "1,000,000 ק\"מ",
+      "500,000 ק\"מ"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "science",
+    "difficulty": "medium",
+    "question": "כמה כרומוזומים יש בתא אנושי רגיל?",
+    "answers": [
+      "44",
+      "48",
+      "23",
+      "46"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "hard",
+    "question": "מהו שמו של חלקיק האור?",
+    "answers": [
+      "אלקטרון",
+      "נייטרון",
+      "פרוטון",
+      "פוטון"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "hard",
+    "question": "איזה יסוד כימי מסומן באות Au בטבלה המחזורית?",
+    "answers": [
+      "כסף",
+      "אלומיניום",
+      "ארגון",
+      "זהב"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "hard",
+    "question": "מהו הדג המהיר ביותר באוקיינוס?",
+    "answers": [
+      "כריש מאקו",
+      "דג חרב",
+      "טונה צהובת סנפיר",
+      "דג מפרשית"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "science",
+    "difficulty": "hard",
+    "question": "מהי היחידה הבסיסית של החיים?",
+    "answers": [
+      "רקמה",
+      "איבר",
+      "תא",
+      "מולקולה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "science",
+    "difficulty": "hard",
+    "question": "איזה חומר כימי גורם לתפוח להשחיר לאחר חיתוך?",
+    "answers": [
+      "ויטמין C",
+      "חומצה לימונית",
+      "אנזים מחמצן (פוליפנול אוקסידאז)",
+      "חומצה גופרתית"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "science",
+    "difficulty": "hard",
+    "question": "מהו בעל החיים היחיד שאינו יכול לקפוץ?",
+    "answers": [
+      "היפופוטם",
+      "פיל",
+      "קרנף",
+      "תנין"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "science",
+    "difficulty": "hard",
+    "question": "מהי תופעת 'סופרנובה'?",
+    "answers": [
+      "לידת כוכב חדש",
+      "התנגשות גלקסיות",
+      "התפוצצות כוכב מסיבי",
+      "חור שחור בולע כוכב"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "easy",
+    "question": "באיזו שנה נחתו בני אדם על הירח לראשונה?",
+    "answers": [
+      "1965",
+      "1972",
+      "1969",
+      "1975"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "easy",
+    "question": "מי צייר את 'המונה ליזה'?",
+    "answers": [
+      "לאונרדו דה וינצ'י",
+      "מיכלאנג'לו",
+      "רפאל",
+      "פיקאסו"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "general",
+    "difficulty": "easy",
+    "question": "כמה ימים יש בשנה מעוברת?",
+    "answers": [
+      "364",
+      "365",
+      "367",
+      "366"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "general",
+    "difficulty": "easy",
+    "question": "מהי השפה המדוברת ביותר בעולם לפי מספר דוברי שפת אם?",
+    "answers": [
+      "אנגלית",
+      "ספרדית",
+      "סינית מנדרינית",
+      "הינדי"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "easy",
+    "question": "איזה מכשיר המציא אלכסנדר גרהם בל?",
+    "answers": [
+      "הרדיו",
+      "הטלגרף",
+      "הטלוויזיה",
+      "הטלפון"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "general",
+    "difficulty": "easy",
+    "question": "מהו הספורט הפופולרי ביותר בעולם?",
+    "answers": [
+      "כדורסל",
+      "קריקט",
+      "כדורגל",
+      "טניס"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "מי כתב את 'הנסיך הקטן'?",
+    "answers": [
+      "ויקטור הוגו",
+      "אנטואן דה סנט-אכזופרי",
+      "ז'ול ורן",
+      "אלבר קאמי"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "באיזו מדינה נמצא המגדל הגבוה ביותר בעולם - בורג' חליפה?",
+    "answers": [
+      "סעודיה",
+      "קטאר",
+      "איחוד האמירויות",
+      "בחריין"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "מהו המטבע הרשמי של יפן?",
+    "answers": [
+      "יואן",
+      "וון",
+      "ין",
+      "רופי"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "איזה ממציא פיתח את הנורה החשמלית המסחרית הראשונה?",
+    "answers": [
+      "ניקולה טסלה",
+      "תומאס אדיסון",
+      "אלכסנדר גרהם בל",
+      "מייקל פאראדיי"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "כמה מדינות חברות באיחוד האירופי (נכון ל-2025)?",
+    "answers": [
+      "25",
+      "27",
+      "30",
+      "28"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "מהו הנהר הארוך ביותר בעולם?",
+    "answers": [
+      "נהר הנילוס",
+      "נהר האמזונס",
+      "נהר המיסיסיפי",
+      "נהר היאנגצה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "באיזו שנה התפרק ברית המועצות?",
+    "answers": [
+      "1989",
+      "1993",
+      "1985",
+      "1991"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "מי היה נשיא ארה\"ב הראשון?",
+    "answers": [
+      "תומאס ג'פרסון",
+      "ג'ורג' וושינגטון",
+      "בנג'מין פרנקלין",
+      "ג'ון אדמס"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "איזו מדינה ידועה כ'ארץ השמש העולה'?",
+    "answers": [
+      "סין",
+      "תאילנד",
+      "יפן",
+      "דרום קוריאה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "medium",
+    "question": "מהו שם הסירה ששקעה ב-1912 במסע הבכורה שלה?",
+    "answers": [
+      "לוזיטניה",
+      "בריטניק",
+      "טיטאניק",
+      "אולימפיק"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "hard",
+    "question": "מהי המדינה הקטנה ביותר בעולם מבחינת שטח?",
+    "answers": [
+      "מונקו",
+      "הוותיקן",
+      "סן מרינו",
+      "ליכטנשטיין"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "general",
+    "difficulty": "hard",
+    "question": "באיזו שנה נערכו אולימפיאדת הקיץ הראשונה בעת המודרנית?",
+    "answers": [
+      "1900",
+      "1896",
+      "1888",
+      "1904"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "general",
+    "difficulty": "hard",
+    "question": "מהו הר הגעש הפעיל הגבוה ביותר באירופה?",
+    "answers": [
+      "וזוב",
+      "אתנה",
+      "סטרומבולי",
+      "הקלה"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "general",
+    "difficulty": "hard",
+    "question": "כמה שחקנים יש בקבוצת רוגבי בזמן משחק?",
+    "answers": [
+      "13",
+      "11",
+      "15",
+      "17"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "hard",
+    "question": "מי המציא את רשת האינטרנט העולמית (WWW)?",
+    "answers": [
+      "סטיב ג'ובס",
+      "טים ברנרס-לי",
+      "ביל גייטס",
+      "וינט סרף"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "general",
+    "difficulty": "hard",
+    "question": "מהו המדבר הגדול ביותר בעולם?",
+    "answers": [
+      "מדבר סהרה",
+      "אנטארקטיקה",
+      "מדבר גובי",
+      "מדבר ערב"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "general",
+    "difficulty": "hard",
+    "question": "באיזו מדינה הומצא משחק השחמט?",
+    "answers": [
+      "פרס",
+      "סין",
+      "הודו",
+      "מצרים"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "general",
+    "difficulty": "hard",
+    "question": "מהו הפרס הראשון שזכה בו אלברט איינשטיין בפרס נובל?",
+    "answers": [
+      "תורת היחסות הפרטית",
+      "האפקט הפוטואלקטרי",
+      "תורת היחסות הכללית",
+      "תנועה בראונית"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "language",
+    "difficulty": "easy",
+    "question": "מהי המילה העברית ל-'תודה רבה' בערבית 'שוכראן'?",
+    "answers": [
+      "תודה",
+      "סליחה",
+      "בבקשה",
+      "שלום"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "language",
+    "difficulty": "easy",
+    "question": "מהי השפה שממנה מגיעה המילה 'בלגן'?",
+    "answers": [
+      "ערבית",
+      "טורקית",
+      "רוסית",
+      "יידיש"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "language",
+    "difficulty": "medium",
+    "question": "מה המשמעות של הביטוי 'לשבור את הראש'?",
+    "answers": [
+      "לחשוב קשה",
+      "להיפצע",
+      "לכאוב",
+      "להתעצבן"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "language",
+    "difficulty": "medium",
+    "question": "מאיזו שפה מגיעה המילה 'דוגרי'?",
+    "answers": [
+      "פרסית",
+      "ערבית",
+      "רוסית",
+      "יידיש"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "language",
+    "difficulty": "hard",
+    "question": "מהו השורש של המילה 'אוניברסיטה' בלטינית?",
+    "answers": [
+      "universus - כולל",
+      "unus - אחד",
+      "universitas - כלל",
+      "universum - יקום"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "language",
+    "difficulty": "easy",
+    "question": "כמה אותיות יש בא\"ב העברי?",
+    "answers": [
+      "24",
+      "26",
+      "20",
+      "22"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "language",
+    "difficulty": "medium",
+    "question": "מה המשמעות של הביטוי 'על קצה המזלג'?",
+    "answers": [
+      "בקצרה",
+      "בזהירות",
+      "באכילה",
+      "בדייקנות"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "language",
+    "difficulty": "hard",
+    "question": "מאיזו שפה מגיעה המילה 'פיג'מה'?",
+    "answers": [
+      "צרפתית",
+      "הינדית",
+      "פרסית",
+      "טורקית"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "language",
+    "difficulty": "medium",
+    "question": "מה הפירוש של המילה 'סבבה' בערבית?",
+    "answers": [
+      "מצוין",
+      "טוב",
+      "יפה",
+      "אריה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "language",
+    "difficulty": "easy",
+    "question": "מהי האות האחרונה בא\"ב העברי?",
+    "answers": [
+      "שין",
+      "ריש",
+      "קוף",
+      "תו"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "language",
+    "difficulty": "hard",
+    "question": "מאיזו שפה מגיעה המילה 'קיוסק'?",
+    "answers": [
+      "טורקית",
+      "יוונית",
+      "צרפתית",
+      "איטלקית"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "language",
+    "difficulty": "medium",
+    "question": "מה המשמעות המקורית של המילה 'חנון' בעברית?",
+    "answers": [
+      "חכם",
+      "רחום וחנון",
+      "חסר חברים",
+      "שקדן"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "language",
+    "difficulty": "easy",
+    "question": "מהי המילה הנכונה בעברית למילה 'טלפון'?",
+    "answers": [
+      "שלוחה",
+      "שלדון",
+      "שחזור",
+      "שקדן"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "language",
+    "difficulty": "hard",
+    "question": "מי חידש את המילה 'גלידה' בעברית?",
+    "answers": [
+      "זאב ז'בוטינסקי",
+      "חיים נחמן ביאליק",
+      "אחד העם",
+      "אליעזר בן יהודה"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "language",
+    "difficulty": "medium",
+    "question": "מה הפירוש של הביטוי 'יצא מהכלים'?",
+    "answers": [
+      "כעס מאוד",
+      "התפטר מעבודה",
+      "עזב את הבית",
+      "שבר כלים"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "language",
+    "difficulty": "hard",
+    "question": "מאיזו שפה מגיעה המילה 'שמבורגר' (פרגר)?",
+    "answers": [
+      "גרמנית",
+      "יידיש",
+      "הונגרית",
+      "פולנית"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "language",
+    "difficulty": "medium",
+    "question": "מה הפירוש של המילה 'יאללה' בערבית?",
+    "answers": [
+      "תודה",
+      "מצוין",
+      "בוא נלך",
+      "שלום"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "language",
+    "difficulty": "easy",
+    "question": "איזו מהמילים הבאות היא מילה מושאלת מצרפתית?",
+    "answers": [
+      "מכנסיים",
+      "ביגוד",
+      "חולצה",
+      "שמלה"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "language",
+    "difficulty": "hard",
+    "question": "מהי השפה הקרובה ביותר לעברית מבחינה לשונית?",
+    "answers": [
+      "ארמית",
+      "ערבית",
+      "אמהרית",
+      "אכדית"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "language",
+    "difficulty": "medium",
+    "question": "מה הפירוש של הביטוי 'לעשות חיים'?",
+    "answers": [
+      "להינשא",
+      "ליהנות",
+      "להרוויח כסף",
+      "לטייל"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "language",
+    "difficulty": "easy",
+    "question": "מהו הניקוד שנמצא מתחת לאות ונראה כמו שלוש נקודות?",
+    "answers": [
+      "חיריק",
+      "קובוץ",
+      "סגול",
+      "שורוק"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "language",
+    "difficulty": "hard",
+    "question": "מאיזו שפה מגיעה המילה 'בוסטן' (גן)?",
+    "answers": [
+      "ערבית",
+      "כורדית",
+      "טורקית",
+      "פרסית"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "language",
+    "difficulty": "medium",
+    "question": "מה הפירוש של המילה 'אחלה' בערבית?",
+    "answers": [
+      "הכי מתוק",
+      "אחי",
+      "חבר",
+      "טעים"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "language",
+    "difficulty": "easy",
+    "question": "באיזו שפה כתובים רוב כתבי הקודש היהודיים?",
+    "answers": [
+      "ארמית",
+      "עברית",
+      "יוונית",
+      "לטינית"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "language",
+    "difficulty": "hard",
+    "question": "מהי המשמעות המקורית של המילה 'מחשב' בעברית הקלאסית?",
+    "answers": [
+      "מכונה",
+      "סופר",
+      "חושב מחשבות",
+      "כלי חישוב"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "food",
+    "difficulty": "easy",
+    "question": "מהו המרכיב העיקרי בפלאפל?",
+    "answers": [
+      "עדשים",
+      "סויה",
+      "פול",
+      "חומוס"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "food",
+    "difficulty": "medium",
+    "question": "מאיזו מדינה מקורו של מאכל הסושי?",
+    "answers": [
+      "יפן",
+      "קוריאה",
+      "תאילנד",
+      "סין"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "food",
+    "difficulty": "easy",
+    "question": "מהו התבלין שנותן לקארי את הצבע הצהוב שלו?",
+    "answers": [
+      "פפריקה",
+      "כורכום",
+      "כמון",
+      "זעפרן"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "food",
+    "difficulty": "hard",
+    "question": "מהו המאכל הלאומי של פרו?",
+    "answers": [
+      "טאקו",
+      "אמפנדה",
+      "סביצ'ה",
+      "ארפה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "food",
+    "difficulty": "medium",
+    "question": "מאיזו מדינה מגיע מאכל הפאד תאי?",
+    "answers": [
+      "וייטנאם",
+      "קמבודיה",
+      "מלזיה",
+      "תאילנד"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "food",
+    "difficulty": "easy",
+    "question": "מה שמים בתוך בורקס 'בורקס תפוחי אדמה'?",
+    "answers": [
+      "תפוחי אדמה",
+      "בשר",
+      "גבינה",
+      "חצילים"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "food",
+    "difficulty": "hard",
+    "question": "מהי המדינה שמייצרת הכי הרבה שוקולד בעולם?",
+    "answers": [
+      "בלגיה",
+      "חוף השנהב",
+      "שוויץ",
+      "גאנה"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "food",
+    "difficulty": "medium",
+    "question": "מהו הפרי שממנו מכינים גואקמולי?",
+    "answers": [
+      "מנגו",
+      "פפאיה",
+      "אבוקדו",
+      "קיווי"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "food",
+    "difficulty": "easy",
+    "question": "מהו המשקה הנפוץ ביותר בעולם אחרי מים?",
+    "answers": [
+      "קפה",
+      "מיץ תפוזים",
+      "חלב",
+      "תה"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "food",
+    "difficulty": "medium",
+    "question": "מאיזו מדינה מגיע מאכל הקוסקוס?",
+    "answers": [
+      "מרוקו",
+      "טורקיה",
+      "יוון",
+      "הודו"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "food",
+    "difficulty": "hard",
+    "question": "מהו הירק הנצרך ביותר בעולם?",
+    "answers": [
+      "תפוח אדמה",
+      "עגבנייה",
+      "בצל",
+      "מלפפון"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "food",
+    "difficulty": "easy",
+    "question": "מהו סוג הגבינה שמשתמשים בו בפיצה מרגריטה?",
+    "answers": [
+      "צ'דר",
+      "גאודה",
+      "מוצרלה",
+      "פרמזן"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "food",
+    "difficulty": "medium",
+    "question": "מהו השם של הלחם השטוח ההודי?",
+    "answers": [
+      "פיתה",
+      "טורטייה",
+      "פוקאצ'ה",
+      "נאן"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "food",
+    "difficulty": "hard",
+    "question": "איזה תבלין הוא היקר ביותר בעולם?",
+    "answers": [
+      "זעפרן",
+      "וניל",
+      "קרדמון",
+      "כורכום"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "food",
+    "difficulty": "easy",
+    "question": "מהו המאכל המסורתי בארוחת שישי בישראל?",
+    "answers": [
+      "שניצל",
+      "חלה",
+      "קוסקוס",
+      "חמין"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "food",
+    "difficulty": "medium",
+    "question": "מאיזה צמח מפיקים את הקקאו?",
+    "answers": [
+      "שיח",
+      "צמח מטפס",
+      "עץ",
+      "דקל"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "food",
+    "difficulty": "hard",
+    "question": "מהו המאכל הכי חריף בעולם לפי סולם סקוביל?",
+    "answers": [
+      "הבנרו",
+      "פלפל רוח",
+      "טרינידד סקורפיון",
+      "קרולינה ריפר"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "food",
+    "difficulty": "medium",
+    "question": "מהו המרכיב העיקרי בטחינה?",
+    "answers": [
+      "שומשום",
+      "בוטנים",
+      "חומוס",
+      "שקדים"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "food",
+    "difficulty": "easy",
+    "question": "מהו שם הארוחה המסורתית בליל הסדר?",
+    "answers": [
+      "קידוש",
+      "סדר פסח",
+      "סעודה",
+      "משתה"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "food",
+    "difficulty": "hard",
+    "question": "מאיזו מדינה מגיע המאכל 'קימצ'י'?",
+    "answers": [
+      "יפן",
+      "סין",
+      "דרום קוריאה",
+      "תאילנד"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "food",
+    "difficulty": "medium",
+    "question": "איזה סוג בשר משמש להכנת שווארמה מסורתית?",
+    "answers": [
+      "עוף",
+      "כבש",
+      "בקר",
+      "כל התשובות נכונות"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "food",
+    "difficulty": "easy",
+    "question": "מהו הפרי שעל עץ הזית?",
+    "answers": [
+      "זית",
+      "תמר",
+      "תאנה",
+      "רימון"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "food",
+    "difficulty": "hard",
+    "question": "מהי המדינה שצורכת הכי הרבה קפה לנפש בעולם?",
+    "answers": [
+      "איטליה",
+      "פינלנד",
+      "ברזיל",
+      "קולומביה"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "food",
+    "difficulty": "medium",
+    "question": "מהו המאכל הישראלי שנקרא 'שקשוקה'?",
+    "answers": [
+      "סלט ירקות",
+      "מרק ירקות",
+      "ביצים ברוטב עגבניות",
+      "תבשיל בשר"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "food",
+    "difficulty": "hard",
+    "question": "מאיזו מדינה מגיעה הגבינה 'רוקפור'?",
+    "answers": [
+      "איטליה",
+      "ספרד",
+      "שוויץ",
+      "צרפת"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "באיזו מדינה נולד כדורגלן העל ליונל מסי?",
+    "answers": [
+      "ברזיל",
+      "ארגנטינה",
+      "ספרד",
+      "אורוגוואי"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "כמה שחקנים יש בקבוצת כדורגל על המגרש?",
+    "answers": [
+      "9",
+      "10",
+      "12",
+      "11"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "מי זכה בגביע העולם בכדורגל 2022 בקטאר?",
+    "answers": [
+      "צרפת",
+      "ברזיל",
+      "קרואטיה",
+      "ארגנטינה"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "באיזו עיר התקיימו המשחקים האולימפיים הראשונים בעת המודרנית (1896)?",
+    "answers": [
+      "אתונה",
+      "פריז",
+      "לונדון",
+      "רומא"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "מהו השיא העולמי בריצת 100 מטר של אוסיין בולט?",
+    "answers": [
+      "9.72 שניות",
+      "9.58 שניות",
+      "9.63 שניות",
+      "9.69 שניות"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "באיזה ענף ספורט מתחרים בווימבלדון?",
+    "answers": [
+      "גולף",
+      "שחייה",
+      "קריקט",
+      "טניס"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "מי הוא כדורסלן ה-NBA עם הכי הרבה אליפויות (11)?",
+    "answers": [
+      "מייקל ג'ורדן",
+      "קובי בראיינט",
+      "לברון ג'יימס",
+      "ביל ראסל"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "מיהו ספורטאי ישראלי שזכה במדליית זהב אולימפית בהתעמלות אמנותית?",
+    "answers": [
+      "נטע ריבקין",
+      "אלכסנדר אבוטבול",
+      "לינוי אשרם",
+      "ירדן ג'רבי"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "כל כמה שנים מתקיימים המשחקים האולימפיים?",
+    "answers": [
+      "כל שנתיים",
+      "כל 4 שנים",
+      "כל 3 שנים",
+      "כל 5 שנים"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "מהו הצבע של הכרטיס שנותן השופט כשמרחיק שחקן מהמגרש בכדורגל?",
+    "answers": [
+      "כחול",
+      "ירוק",
+      "לבן",
+      "אדום"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "מי הוא השחקן שכבש הכי הרבה שערים בתולדות הכדורגל הבינלאומי?",
+    "answers": [
+      "ליונל מסי",
+      "כריסטיאנו רונאלדו",
+      "פלה",
+      "עלי דאי"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "באיזו שנה זכתה מכבי תל אביב באליפות אירופה בכדורסל לראשונה?",
+    "answers": [
+      "1969",
+      "1981",
+      "1977",
+      "1974"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "מהו המרחק של ריצת מרתון?",
+    "answers": [
+      "40 ק\"מ",
+      "50 ק\"מ",
+      "35 ק\"מ",
+      "42.195 ק\"מ"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "איזו מדינה זכתה הכי הרבה פעמים בגביע העולם בכדורגל?",
+    "answers": [
+      "גרמניה",
+      "איטליה",
+      "ארגנטינה",
+      "ברזיל"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "מהו גובה הסל בכדורסל מהרצפה?",
+    "answers": [
+      "2.80 מטר",
+      "3.05 מטר",
+      "3.20 מטר",
+      "2.95 מטר"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "באיזה ענף ספורט משתמשים במחבט ובכדור תנועה צהוב קטן?",
+    "answers": [
+      "בייסבול",
+      "קריקט",
+      "טניס",
+      "בדמינטון"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "מי היה אלוף העולם הישראלי הראשון בג'ודו?",
+    "answers": [
+      "ירדן ג'רבי",
+      "אורי ששון",
+      "יעל ארד",
+      "סגי מוקי"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "כמה טבעות יש בסמל האולימפי?",
+    "answers": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "מיהו השחקן הצעיר ביותר שכבש שער בגמר גביע העולם בכדורגל?",
+    "answers": [
+      "רונאלדו",
+      "קיליאן אמבפה",
+      "פלה",
+      "מיכאל אוון"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "באיזו מדינה המציאו את משחק הכדורסל?",
+    "answers": [
+      "אנגליה",
+      "קנדה",
+      "ארצות הברית",
+      "צרפת"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "מהו ענף הספורט הפופולרי ביותר בעולם?",
+    "answers": [
+      "כדורסל",
+      "קריקט",
+      "כדורגל",
+      "טניס"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "sports",
+    "difficulty": "hard",
+    "question": "מי הוא השחייין בעל הכי הרבה מדליות זהב אולימפיות בהיסטוריה?",
+    "answers": [
+      "מייקל פלפס",
+      "איאן תורפ",
+      "מארק שפיץ",
+      "ריאן לוכטה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "מה שמו של אצטדיון הכדורגל הגדול ביותר בישראל?",
+    "answers": [
+      "אצטדיון בלומפילד",
+      "אצטדיון סמי עופר",
+      "אצטדיון טדי",
+      "אצטדיון נתניה"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "sports",
+    "difficulty": "easy",
+    "question": "כמה שחקנים יש בקבוצת כדורסל על המגרש?",
+    "answers": [
+      "6",
+      "4",
+      "7",
+      "5"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "sports",
+    "difficulty": "medium",
+    "question": "באיזו מדינה נולד שחקן הכדורגל ניימאר?",
+    "answers": [
+      "ארגנטינה",
+      "ברזיל",
+      "קולומביה",
+      "פורטוגל"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "music",
+    "difficulty": "easy",
+    "question": "מי שרה את השיר 'עיר קטנה'?",
+    "answers": [
+      "עידן רייכל",
+      "שלמה ארצי",
+      "אריק איינשטיין",
+      "יהודית רביץ"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "באיזו שנה זכתה נטע ברזילי באירוויזיון?",
+    "answers": [
+      "2017",
+      "2019",
+      "2018",
+      "2020"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "music",
+    "difficulty": "easy",
+    "question": "כמה מיתרים יש לגיטרה קלאסית?",
+    "answers": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "music",
+    "difficulty": "hard",
+    "question": "מיהו המלחין שחיבר את 'הסימפוניה התשיעית' כשהיה כבר חירש לחלוטין?",
+    "answers": [
+      "מוצרט",
+      "באך",
+      "בטהובן",
+      "שופן"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "מהו שמו של השיר שזיכה את דנה אינטרנשיונל באירוויזיון?",
+    "answers": [
+      "דיווה",
+      "עיניים שלי",
+      "כנפיים של משי",
+      "את לי מלך"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "music",
+    "difficulty": "easy",
+    "question": "מה שמה של להקת הבנים הבריטית שכללה את ג'ון לנון?",
+    "answers": [
+      "רולינג סטונז",
+      "דה ביטלס",
+      "קווין",
+      "פינק פלויד"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "music",
+    "difficulty": "hard",
+    "question": "מי כתב את המילים לשיר 'ירושלים של זהב'?",
+    "answers": [
+      "חיים גורי",
+      "נעמי שמר",
+      "רחל",
+      "נתן אלתרמן"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "מהו כלי הנגינה הגדול ביותר בתזמורת סימפונית?",
+    "answers": [
+      "צ'לו",
+      "קונטרבס",
+      "טובה",
+      "פסנתר כנף"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "music",
+    "difficulty": "easy",
+    "question": "איזו זמרת ידועה בכינוי 'מלכת הפופ'?",
+    "answers": [
+      "ביונסה",
+      "מדונה",
+      "אדל",
+      "ליידי גאגא"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "music",
+    "difficulty": "hard",
+    "question": "כמה סימפוניות חיבר מוצרט במהלך חייו?",
+    "answers": [
+      "41",
+      "35",
+      "50",
+      "32"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "מי הוא הזמר הישראלי שהוציא את האלבום 'שלוש'?",
+    "answers": [
+      "אייל גולן",
+      "עומר אדם",
+      "שלמה ארצי",
+      "עידן רייכל"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "music",
+    "difficulty": "easy",
+    "question": "מהו כלי הנגינה שמנגנים עליו על ידי נשיפה ולחיצת מקשים?",
+    "answers": [
+      "גיטרה",
+      "תופים",
+      "חליל",
+      "כינור"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "music",
+    "difficulty": "hard",
+    "question": "באיזו שנה התקיים פסטיוודסטוק המקורי?",
+    "answers": [
+      "1967",
+      "1971",
+      "1965",
+      "1969"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "איזו להקה ישראלית שרה את השיר 'לונדון'?",
+    "answers": [
+      "משינה",
+      "אתניקס",
+      "טיפקס",
+      "כוורת"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "מה שמו של המנצח שניהל את הפילהרמונית הישראלית במשך עשרות שנים?",
+    "answers": [
+      "דניאל ברנבוים",
+      "זובין מהטה",
+      "לאונרד ברנשטיין",
+      "גוסטבו דודמל"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "music",
+    "difficulty": "easy",
+    "question": "מי שר את השיר 'בואי נצא לדרך'?",
+    "answers": [
+      "אריק איינשטיין",
+      "שלמה ארצי",
+      "יהורם גאון",
+      "אביהו מדינה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "music",
+    "difficulty": "hard",
+    "question": "באיזו מדינה הומצא כלי הנגינה סקסופון?",
+    "answers": [
+      "צרפת",
+      "גרמניה",
+      "בלגיה",
+      "הולנד"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "מי הלחין את הפסקול לסרט 'רשימת שינדלר'?",
+    "answers": [
+      "הנס צימר",
+      "ג'ון וויליאמס",
+      "אניו מוריקונה",
+      "הווארד שור"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "music",
+    "difficulty": "easy",
+    "question": "כמה מקשים יש בפסנתר סטנדרטי?",
+    "answers": [
+      "76",
+      "88",
+      "92",
+      "80"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "music",
+    "difficulty": "hard",
+    "question": "מיהו הזמר שהוציא את האלבום 'Thriller', האלבום הנמכר ביותר בהיסטוריה?",
+    "answers": [
+      "פרינס",
+      "אלטון ג'ון",
+      "אלביס פרסלי",
+      "מייקל ג'קסון"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "מה שמה של להקת הרוק שבראשה עמד פרדי מרקורי?",
+    "answers": [
+      "לד זפלין",
+      "קווין",
+      "AC/DC",
+      "דיפ פרפל"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "music",
+    "difficulty": "easy",
+    "question": "איזה כלי נגינה ידוע גם בשם 'כינור דוד'?",
+    "answers": [
+      "נבל",
+      "חליל",
+      "עוד",
+      "כינור"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "music",
+    "difficulty": "hard",
+    "question": "מי הלחין את 'ארבע העונות', יצירה מפורסמת למוזיקה קלאסית?",
+    "answers": [
+      "באך",
+      "הנדל",
+      "ויוואלדי",
+      "מוצרט"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "מי שרה את השיר 'הללויה' שנכתב על ידי לאונרד כהן וזכה בפופולריות עצומה?",
+    "answers": [
+      "ג'ף באקלי",
+      "לאונרד כהן",
+      "ריהאנה",
+      "אדל"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "music",
+    "difficulty": "medium",
+    "question": "מי היא הזמרת הישראלית שהוציאה את האלבום 'רדיו' ב-1986?",
+    "answers": [
+      "ריטה",
+      "יהודית רביץ",
+      "נורית גלרון",
+      "גלי עטרי"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "popculture",
+    "difficulty": "easy",
+    "question": "מי גילם את ג'ק דוסון בסרט 'טיטניק'?",
+    "answers": [
+      "ג'וני דפ",
+      "בראד פיט",
+      "לאונרדו דיקפריו",
+      "טום קרוז"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "popculture",
+    "difficulty": "easy",
+    "question": "איזו להקה ישראלית שרה את 'יש לי סיפור'?",
+    "answers": [
+      "טיפקס",
+      "משינה",
+      "כוורת",
+      "אתניקס"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "popculture",
+    "difficulty": "easy",
+    "question": "מהו שמו של הדג בסרט 'נמו' שמחפשים אותו?",
+    "answers": [
+      "דורי",
+      "נמו",
+      "גיל",
+      "מרלין"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "popculture",
+    "difficulty": "easy",
+    "question": "מי הוא גיבור העל שנקרא גם בשם ברוס וויין?",
+    "answers": [
+      "באטמן",
+      "סופרמן",
+      "פלאש",
+      "אקוומן"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "popculture",
+    "difficulty": "easy",
+    "question": "באיזו סדרת אנימציה מופיעה משפחה צהובה מספרינגפילד?",
+    "answers": [
+      "הסימפסונים",
+      "משפחת גריפין",
+      "פיוצ'רמה",
+      "בוב ספוג"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "popculture",
+    "difficulty": "medium",
+    "question": "מי זכתה בתחרות האירוויזיון עבור ישראל בשנת 2018?",
+    "answers": [
+      "עדן גולן",
+      "דנה אינטרנשיונל",
+      "שירי מימון",
+      "נטע ברזילי"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "popculture",
+    "difficulty": "medium",
+    "question": "מהו שמו של הממלכה הבדיונית בסרט 'הפנתר השחור'?",
+    "answers": [
+      "אסגארד",
+      "נרניה",
+      "ווקנדה",
+      "גנדור"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "popculture",
+    "difficulty": "medium",
+    "question": "איזה שחקן ישראלי גילם את וונדר וומן בקולנוע?",
+    "answers": [
+      "גל גדות",
+      "אילנית לוי",
+      "נועה תשבי",
+      "מורן אטיאס"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "popculture",
+    "difficulty": "medium",
+    "question": "מהי הסדרה הישראלית שעליה מבוססת הסדרה האמריקאית 'Homeland'?",
+    "answers": [
+      "פאודה",
+      "שטיסל",
+      "חטופים",
+      "בטיפול"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "popculture",
+    "difficulty": "medium",
+    "question": "מי כתב את שיר 'הלויתן' של עידן רייכל?",
+    "answers": [
+      "נתן אלתרמן",
+      "עידן רייכל",
+      "אהוד בנאי",
+      "מאיר אריאל"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "popculture",
+    "difficulty": "medium",
+    "question": "באיזה סרט אמר הדמות 'אני הולך להציע לו הצעה שהוא לא יוכל לסרב לה'?",
+    "answers": [
+      "איש טוב",
+      "קזינו",
+      "הסנדק",
+      "פני שקט"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "popculture",
+    "difficulty": "medium",
+    "question": "מהו שם הרשת החברתית שהושקה בשנת 2016 ומתמקדת בסרטונים קצרים?",
+    "answers": [
+      "טוויטר",
+      "טיקטוק",
+      "אינסטגרם",
+      "סנאפצ'ט"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "popculture",
+    "difficulty": "hard",
+    "question": "מי ביים את הסרט הישראלי 'ואלס עם באשיר'?",
+    "answers": [
+      "ארי פולמן",
+      "יוסף סידר",
+      "שמואל מעוז",
+      "נדב לפיד"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "popculture",
+    "difficulty": "hard",
+    "question": "איזה סרט ישראלי היה מועמד לאוסקר בקטגוריית סרט זר בשנת 2009?",
+    "answers": [
+      "ואלס עם באשיר",
+      "לבנון",
+      "ביקור התזמורת",
+      "עג'מי"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "popculture",
+    "difficulty": "hard",
+    "question": "מהו שמו של הזמר הישראלי שהוציא את האלבום 'פלסטלינה' ב-1979?",
+    "answers": [
+      "מאיר אריאל",
+      "אריק איינשטיין",
+      "יהודית רביץ",
+      "שלום חנוך"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "popculture",
+    "difficulty": "hard",
+    "question": "איזו סדרת טלוויזיה ישראלית זכתה בפרס Emmy הבינלאומי?",
+    "answers": [
+      "שטיסל",
+      "פאודה",
+      "טהרן",
+      "בטיפול"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "popculture",
+    "difficulty": "hard",
+    "question": "מי מלחין את המוזיקה לרוב סרטיו של כריסטופר נולאן?",
+    "answers": [
+      "הנס צימר",
+      "דני אלפמן",
+      "ג'ון ויליאמס",
+      "אלכסנדר דספלאט"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "holidays",
+    "difficulty": "easy",
+    "question": "מהו המאכל המסורתי שאוכלים בחנוכה?",
+    "answers": [
+      "חלה",
+      "סופגניות",
+      "אוזני המן",
+      "מצות"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "holidays",
+    "difficulty": "easy",
+    "question": "מה שם השירה שאומרים בליל הסדר אחרי הארוחה?",
+    "answers": [
+      "הלל",
+      "דיינו",
+      "חד גדיא",
+      "מה נשתנה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "holidays",
+    "difficulty": "easy",
+    "question": "כמה נרות מדליקים בסך הכל במהלך כל ימי החנוכה (כולל שמש)?",
+    "answers": [
+      "44",
+      "36",
+      "8",
+      "64"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "holidays",
+    "difficulty": "easy",
+    "question": "באיזה חג יהודי צמים 25 שעות?",
+    "answers": [
+      "תשעה באב",
+      "צום גדליה",
+      "י\"ז בתמוז",
+      "יום כיפור"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "holidays",
+    "difficulty": "easy",
+    "question": "מה שמו של המנהג לזרוק פירורי לחם למים בראש השנה?",
+    "answers": [
+      "ביעור חמץ",
+      "תשליך",
+      "הגעלה",
+      "כפרות"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "holidays",
+    "difficulty": "medium",
+    "question": "מהו הסימן המיוחד שמופיע על הסביבון בישראל?",
+    "answers": [
+      "פ.ג.ה.ש",
+      "נ.ג.פ.ש",
+      "נ.ג.ה.פ",
+      "נ.ג.ה.ש"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "holidays",
+    "difficulty": "medium",
+    "question": "מהו השם העברי של חג שמחת תורה בחו\"ל?",
+    "answers": [
+      "שמחת תורה",
+      "חול המועד",
+      "הושענא רבה",
+      "שמיני עצרת"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "holidays",
+    "difficulty": "medium",
+    "question": "כמה צומות ציבור יש ביהדות?",
+    "answers": [
+      "5",
+      "7",
+      "4",
+      "6"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "holidays",
+    "difficulty": "medium",
+    "question": "מהו הסדר הנכון של סימני ליל הסדר?",
+    "answers": [
+      "קדש, כרפס, ורחץ, יחץ",
+      "ורחץ, קדש, כרפס, יחץ",
+      "קדש, ורחץ, כרפס, יחץ",
+      "קדש, יחץ, כרפס, ורחץ"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "holidays",
+    "difficulty": "medium",
+    "question": "איזו מצווה מיוחדת מקיימים ביום פורים מלבד קריאת מגילה?",
+    "answers": [
+      "תקיעת שופר",
+      "הדלקת נרות",
+      "משלוח מנות",
+      "ישיבה בסוכה"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "holidays",
+    "difficulty": "medium",
+    "question": "באיזה חודש עברי חל תמיד חג הפסח?",
+    "answers": [
+      "תשרי",
+      "ניסן",
+      "אייר",
+      "אדר"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "holidays",
+    "difficulty": "medium",
+    "question": "מהו ט\"ו בשבט?",
+    "answers": [
+      "יום ירושלים",
+      "ראש השנה לאילנות",
+      "יום העצמאות",
+      "יום הזיכרון לחורבן הבית"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "holidays",
+    "difficulty": "hard",
+    "question": "כמה פעמים מוזכר שמו של משה בהגדה של פסח המסורתית?",
+    "answers": [
+      "חמש פעמים",
+      "אף פעם",
+      "שלוש פעמים",
+      "פעם אחת"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "holidays",
+    "difficulty": "hard",
+    "question": "מהו שם החג שחוגגים 33 יום אחרי פסח?",
+    "answers": [
+      "שבועות",
+      "יום העצמאות",
+      "יום ירושלים",
+      "ל\"ג בעומר"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "holidays",
+    "difficulty": "hard",
+    "question": "לפי המסורת, כמה שנים חנוכיית בית המקדש דלקה בנס חנוכה?",
+    "answers": [
+      "3 ימים",
+      "7 ימים",
+      "8 ימים",
+      "10 ימים"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "holidays",
+    "difficulty": "hard",
+    "question": "מהו ה'עירוב' שמקיפים ערים רבות בישראל?",
+    "answers": [
+      "חומה לשמירה",
+      "תעלת מים",
+      "חוט או גדר סמליים להיתר טלטול בשבת",
+      "קו תחבורה ציבורית"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "holidays",
+    "difficulty": "hard",
+    "question": "איזה ספר בתנ\"ך קוראים בחג שבועות?",
+    "answers": [
+      "מגילת קוהלת",
+      "מגילת אסתר",
+      "שיר השירים",
+      "מגילת רות"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "israel",
+    "difficulty": "easy",
+    "question": "מהו הר הגעש היחיד בישראל?",
+    "answers": [
+      "הר הגלבוע",
+      "אין הר געש פעיל בישראל",
+      "הר תבור",
+      "הר מירון"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "israel",
+    "difficulty": "easy",
+    "question": "מה שם הנהר הארוך ביותר בישראל?",
+    "answers": [
+      "נחל הבשור",
+      "נחל אלכסנדר",
+      "נחל הירקון",
+      "נהר הירדן"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "israel",
+    "difficulty": "easy",
+    "question": "איזו עיר ישראלית ידועה כ'עיר הבהאים'?",
+    "answers": [
+      "עכו",
+      "נצרת",
+      "תל אביב",
+      "חיפה"
+    ],
+    "correctAnswer": 3
+  },
+  {
+    "category": "israel",
+    "difficulty": "easy",
+    "question": "מה שם השירות הסדיר לנשים בצה\"ל?",
+    "answers": [
+      "שנתיים",
+      "שנתיים ושמונה חודשים",
+      "שנה וחצי",
+      "שלוש שנים"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "israel",
+    "difficulty": "easy",
+    "question": "מהו הים הנמוך ביותר בעולם הנמצא בישראל?",
+    "answers": [
+      "הכנרת",
+      "ים סוף",
+      "ים המלח",
+      "הים התיכון"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "israel",
+    "difficulty": "medium",
+    "question": "מי כתב את מילות ההמנון הלאומי 'התקווה'?",
+    "answers": [
+      "זאב ז'בוטינסקי",
+      "חיים נחמן ביאליק",
+      "נפתלי הרץ אימבר",
+      "שאול טשרניחובסקי"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "israel",
+    "difficulty": "medium",
+    "question": "באיזו עיר בישראל נמצא מוזיאון ישראל?",
+    "answers": [
+      "ירושלים",
+      "תל אביב",
+      "באר שבע",
+      "חיפה"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "israel",
+    "difficulty": "medium",
+    "question": "מהו הקיבוץ הראשון שהוקם בארץ ישראל?",
+    "answers": [
+      "עין חרוד",
+      "נהלל",
+      "דגניה",
+      "גבעת ברנר"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "category": "israel",
+    "difficulty": "medium",
+    "question": "איזו עיר ישראלית מכונה 'עיר ללא הפסקה' ונבחרה כאתר מורשת עולמית של אונסקו?",
+    "answers": [
+      "תל אביב",
+      "ירושלים",
+      "חיפה",
+      "עכו"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "israel",
+    "difficulty": "medium",
+    "question": "מה שם הרשות שמנהלת את מערכת הרכבות בישראל?",
+    "answers": [
+      "רכבת ישראל",
+      "דן",
+      "אגד",
+      "נתיבי איילון"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "israel",
+    "difficulty": "hard",
+    "question": "מה שם הנקודה הדרומית ביותר של ישראל?",
+    "answers": [
+      "אילת",
+      "טאבה",
+      "יוטבתה",
+      "מפרץ שלמה"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "israel",
+    "difficulty": "hard",
+    "question": "מיהו האדריכל שתכנן את בניין בית המשפט העליון בירושלים?",
+    "answers": [
+      "משה ספדיה",
+      "רם כרמי ועדה כרמי-מלמד",
+      "דן איתן",
+      "ריכרד מאייר"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "category": "israel",
+    "difficulty": "hard",
+    "question": "כמה אזורי זמן יש בישראל?",
+    "answers": [
+      "1",
+      "תלוי בעונה",
+      "3",
+      "2"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "israel",
+    "difficulty": "hard",
+    "question": "מיהי הישראלית הראשונה שזכתה בפרס נובל?",
+    "answers": [
+      "עדה יונת",
+      "אורלי לוי-אבקסיס",
+      "דליה איציק",
+      "שולמית אלוני"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "category": "israel",
+    "difficulty": "hard",
+    "question": "מהו שמו של המנהרה הארוכה ביותר בישראל?",
+    "answers": [
+      "מנהרת יערות הכרמל",
+      "מנהרת הכרמל",
+      "מנהרת הצפון",
+      "מנהרות הראל"
+    ],
+    "correctAnswer": 3
+  }
+]

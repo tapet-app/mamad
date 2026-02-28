@@ -1,0 +1,306 @@
+/* ── Host Screen Layout ────────────────────────────────────────────────── */
+.host-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* ── Lobby ──────────────────────────────────────────────────────────────── */
+.lobby-info {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.lobby-info .qr-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.lobby-info .qr-section img {
+  width: 200px;
+  height: 200px;
+  border-radius: var(--radius);
+  background: #fff;
+  padding: 8px;
+}
+
+.lobby-info .code-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.player-count {
+  font-size: 1.3rem;
+  color: var(--text-muted);
+}
+
+.player-count span {
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 1.6rem;
+}
+
+/* ── Question Display ──────────────────────────────────────────────────── */
+.question-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 20px;
+}
+
+.question-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.question-number {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+}
+
+.question-text {
+  font-size: 2.2rem;
+  font-weight: 800;
+  text-align: center;
+  padding: 30px 20px;
+  line-height: 1.4;
+}
+
+.answers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.answer-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 20px;
+  border-radius: var(--radius);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+  min-height: 90px;
+  transition: opacity 0.3s, transform 0.3s;
+  line-height: 1.3;
+}
+
+.answer-card:nth-child(1) { background: var(--answer-0); }
+.answer-card:nth-child(2) { background: var(--answer-1); }
+.answer-card:nth-child(3) { background: var(--answer-2); }
+.answer-card:nth-child(4) { background: var(--answer-3); }
+
+.answer-card.correct {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(76, 175, 80, 0.6);
+  outline: 4px solid var(--success);
+}
+
+.answer-card.wrong {
+  opacity: 0.35;
+  transform: scale(0.95);
+}
+
+/* ── Answer Count ──────────────────────────────────────────────────────── */
+.answer-counter {
+  font-size: 1.3rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.answer-counter span {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+/* ── Distribution Bars ─────────────────────────────────────────────────── */
+.distribution {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 20px;
+  height: 150px;
+  width: 100%;
+  max-width: 600px;
+  padding-top: 20px;
+}
+
+.dist-bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.dist-bar {
+  width: 100%;
+  border-radius: 8px 8px 0 0;
+  min-height: 10px;
+  transition: height 0.6s ease-out;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 8px;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.dist-bar:nth-child(1) { background: var(--answer-0); }
+
+.dist-bar-wrapper:nth-child(1) .dist-bar { background: var(--answer-0); }
+.dist-bar-wrapper:nth-child(2) .dist-bar { background: var(--answer-1); }
+.dist-bar-wrapper:nth-child(3) .dist-bar { background: var(--answer-2); }
+.dist-bar-wrapper:nth-child(4) .dist-bar { background: var(--answer-3); }
+
+.dist-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* ── Leaderboard ───────────────────────────────────────────────────────── */
+.leaderboard {
+  width: 100%;
+  max-width: 500px;
+}
+
+.leaderboard-row {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  background: var(--bg-light);
+  border-radius: var(--radius);
+  margin-bottom: 8px;
+  gap: 16px;
+  animation: slideInRight 0.3s ease-out;
+}
+
+.leaderboard-row:nth-child(1) {
+  background: linear-gradient(135deg, #ffd700 0%, #ffb300 100%);
+  color: #1a1a2e;
+}
+
+.leaderboard-row:nth-child(2) {
+  background: linear-gradient(135deg, #c0c0c0 0%, #a0a0a0 100%);
+  color: #1a1a2e;
+}
+
+.leaderboard-row:nth-child(3) {
+  background: linear-gradient(135deg, #cd7f32 0%, #a0652a 100%);
+  color: #1a1a2e;
+}
+
+.leaderboard-position {
+  font-size: 1.5rem;
+  font-weight: 900;
+  min-width: 36px;
+  text-align: center;
+}
+
+.leaderboard-name {
+  flex: 1;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.leaderboard-score {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+/* ── Podium ────────────────────────────────────────────────────────────── */
+.podium {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px;
+  height: 350px;
+  margin-top: 40px;
+}
+
+.podium-place {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  animation: slideUp 0.6s ease-out both;
+}
+
+.podium-place:nth-child(1) { animation-delay: 0.4s; }
+.podium-place:nth-child(2) { animation-delay: 0s; }
+.podium-place:nth-child(3) { animation-delay: 0.8s; }
+
+.podium-name {
+  font-size: 1.4rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.podium-score {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.podium-bar {
+  width: 140px;
+  border-radius: 12px 12px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 900;
+  color: #1a1a2e;
+}
+
+.podium-place:nth-child(1) .podium-bar {
+  /* 2nd place - left */
+  height: 160px;
+  background: linear-gradient(180deg, #c0c0c0, #a0a0a0);
+}
+
+.podium-place:nth-child(2) .podium-bar {
+  /* 1st place - center */
+  height: 220px;
+  background: linear-gradient(180deg, #ffd700, #ffb300);
+}
+
+.podium-place:nth-child(3) .podium-bar {
+  /* 3rd place - right */
+  height: 120px;
+  background: linear-gradient(180deg, #cd7f32, #a0652a);
+}
+
+/* ── Host Responsive ───────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .question-text {
+    font-size: 1.6rem;
+    padding: 20px 10px;
+  }
+
+  .answers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .answer-card {
+    font-size: 1.2rem;
+    min-height: 70px;
+    padding: 18px 16px;
+  }
+
+  .podium-bar {
+    width: 100px;
+  }
+}
